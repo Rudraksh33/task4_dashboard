@@ -1,0 +1,157 @@
+# Sales Performance Dashboard – Power BI Project
+
+## Project Overview
+
+This project presents an interactive Sales Performance Dashboard developed using Power BI to analyze sales, profitability, product categories, customer purchasing behavior, and regional performance across European markets during 2019–2020.
+
+The dashboard transforms raw transactional data into actionable business insights through visual analytics and KPI tracking.
+
+---
+
+## Objective
+
+The objective of this project is to:
+
+* Monitor overall sales performance.
+* Analyze profitability across categories.
+* Identify top-performing countries.
+* Study monthly sales trends.
+* Understand customer purchasing behavior by device type.
+* Provide data-driven recommendations for business growth.
+
+---
+
+## Tools & Technologies Used
+
+* Power BI Desktop
+* DAX (Data Analysis Expressions)
+* Data Visualization
+* Business Analytics
+* Sales Export Dataset (2019–2020)
+
+---
+
+## Dashboard KPIs
+
+The dashboard tracks the following key performance indicators:
+
+* Total Sales: €113.36M
+* Total Cost: €94.37M
+* Total Profit: €18.99M
+* Profit Margin: 16.75%
+
+---
+
+## Dashboard Features
+
+### 1. KPI Cards
+
+Provides a quick overview of:
+
+* Total Sales
+* Total Cost
+* Total Profit
+* Profit Margin %
+
+### 2. Monthly Sales Trend Analysis
+
+Visualizes monthly sales performance and helps identify seasonal trends.
+
+### 3. Top Countries by Sales
+
+Ranks countries according to total revenue generated.
+
+### 4. Profit by Category
+
+Shows profitability contribution of each product category.
+
+### 5. Device Type Distribution
+
+Analyzes sales contribution from:
+
+* PC
+* Mobile
+* Tablet
+
+### 6. Interactive Filters
+
+Users can dynamically filter dashboard data by:
+
+* Date Range
+* Country
+* Product Category
+
+---
+
+## Key Insights
+
+### Regional Performance
+
+* Portugal is the highest revenue-generating country.
+* France and Sweden are the next strongest markets.
+* Revenue is concentrated among a few major European countries.
+
+### Product Performance
+
+* Clothing is the most profitable category.
+* Appliances and Games also contribute significantly.
+* Accessories and Other categories generate comparatively lower profits.
+
+### Device Analysis
+
+* PC contributes approximately 78–79% of total sales.
+* Mobile contributes around 14%.
+* Tablet contributes around 7–8%.
+
+### Sales Trends
+
+* Sales peak during June.
+* Performance declines between August and November.
+* Strong recovery is observed during December.
+
+---
+
+## Business Recommendations
+
+### Expand Market Presence
+
+Focus on underperforming countries while replicating successful strategies used in Portugal and France.
+
+### Invest in High-Profit Categories
+
+Increase marketing and inventory support for Clothing and Appliances.
+
+### Launch Off-Peak Campaigns
+
+Introduce promotional campaigns during slower months to stabilize revenue.
+
+### Optimize Digital Experience
+
+Prioritize desktop user experience while improving mobile conversion rates.
+
+---
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+* Data Cleaning and Transformation
+* Data Modeling in Power BI
+* DAX Measure Creation
+* Interactive Dashboard Design
+* Business Intelligence Reporting
+* Data-Driven Decision Making
+
+---
+
+## Conclusion
+
+This dashboard demonstrates how Power BI can convert large-scale sales data into meaningful business intelligence. The project provides stakeholders with real-time visibility into revenue, profitability, customer behavior, and regional performance, enabling faster and more informed business decisions.
+
+---
+
+### Author
+
+**Rudraksh Bhardwaj**
+
+Power BI | Data Analytics | Business Intelligence
